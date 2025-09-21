@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Apple Student Grades</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<div id="navbar">
+    <a href="task1.html">Task 1</a>
+    <a href="task2.html">Task 2</a>
+    <a href="task3.html">Task 3</a>
+    <a href="task4.html">Task 4</a>
+</div>
+<body>
+  <h1 id="grades-title">Apple Academy Grades</h1>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Aida</td>
+      <td>Web Development</td>
+      <td>A</td>
+    </tr>
+    <tr class="highlight-row">
+      <td>Ali</td>
+      <td>CSS Styling</td>
+      <td>B+</td>
+    </tr>
+    <tr>
+      <td>Sam</td>
+      <td>JavaScript</td>
+      <td>A-</td>
+    </tr>
+  </table>
+
+  <h2>Feedback Form</h2>
+  <form id="feedback-form">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name"><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email"><br>
+
+    <label for="role">Role:</label><br>
+    <select id="role">
+      <option>Student</option>
+      <option>Teacher</option>
+      <option>Other</option>
+    </select><br>
+
+    <p>Do you like Apple?</p>
+    <input type="radio" name="like" value="yes"> Yes
+    <input type="radio" name="like" value="no"> No<br>
+
+    <label for="comments">Comments:</label><br>
+    <textarea id="comments"></textarea><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
